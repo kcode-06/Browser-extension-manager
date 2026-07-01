@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/browser-extensions-manager-ui-main/style.css">
+</head>
+
+
+<body>
+    <nav>
+        <div class="dashboard">
+            <div class="navlogo">
+            <img src="./assets/images/logo.svg" alt="Extensions logo" />
+            </div>
+        </div> 
+
+        <div>
+            <button class="theme-btn" onclick="toggleTheme()" >
+                <img src="./assets/images/icon-moon.svg" alt="A moon icon"/>
+            </button>
+        </div>
+    </nav>
+
+    <Main>
+        <div class="Listhead">
+           <h1>Extensions List</h1> 
+        </div>
+        
+       
+        <div class="button-filter">
+            <button class="button-filter All" onclick="filter('All')">All</button>
+            <button class="button-filter Active" onclick="filter('Active')">Active</button>
+            <button class="button-filter Inactive" onclick="filter('Inactive')">Inactive</button>
+        </div>
+
+      
+        <div id="grid">
+            <div class="card">
+                <div class="card-header">
+                    <img src="./assets/images/logo-devlens.svg" alt="Devlens Icon"/>
+                    <div class="card-text">
+                        <h2>Devlens</h2>
+                        <p>Quickly inspect page layouts and visualize element boundaries.</p>
+                    </div>
+                </div>
+                <div class="card-buttons">
+                    <button class="remove-btn">Remove</button>
+                    <label class="toggle">
+                        <input type="checkbox" /> 
+                        <div class="toggle-track"></div>  
+                        <div class="toggle-thumb"></div>  
+                    </label>
+                </div>
+            </div>
+            
+           
+            <div class="card">
+                <div class="card-header">
+                    <img src="./assets/images/logo-style-spy.svg" alt="StyleSpy Icon"/>
+                    <div class="card-text">
+                        <h2>StyleSpy</h2>
+                        <p>Instantly analyze and copy CSS from any webpage element.</p>
+                    </div>
+                </div>
+                <div class="card-buttons">
+                    <button class="remove-btn">Remove</button>
+                    <label class="toggle">
+                        <input type="checkbox" /> 
+                        <div class="toggle-track"></div>  
+                        <div class="toggle-thumb"></div>  
+                    </label>
+                </div>
+            </div>
+
+           
+            <div class="card">
+                <div class="card-header">
+                    <img src="./assets/images/logo-speed-boost.svg" alt="SpeedBoost Icon"/>
+                    <div class="card-text">
+                        <h2>SpeedBoost</h2>
+                        <p>Optimizes browser resource usage to accelerate page loading.</p>
+                    </div>
+                </div>
+                <div class="card-buttons">
+                    <button class="remove-btn">Remove</button>
+                    <label class="toggle">
+                        <input type="checkbox" /> 
+                        <div class="toggle-track"></div>  
+                        <div class="toggle-thumb"></div>  
+                    </label>
+                </div>
+            </div>
+
+           
+            <div class="card">
+                <div class="card-header">
+                    <img src="./assets/images/logo-json-wizard.svg" alt="JSONWizard Icon"/>
+                    <div class="card-text">
+                        <h2>JSONWizard</h2>
+                        <p>Formats, validates, and prettifies JSON responses in-browser.</p>
+                    </div>
+                </div>
+                <div class="card-buttons">
+                    <button class="remove-btn">Remove</button>
+                    <label class="toggle">
+                        <input type="checkbox" /> 
+                        <div class="toggle-track"></div>  
+                        <div class="toggle-thumb"></div>  
+                    </label>
+                </div>
+            </div>
+
+           
+            <div class="card">
+                <div class="card-header">
+                    <img src="./assets/images/logo-tab-master-pro.svg" alt="TabMaster Icon"/>
+                    <div class="card-text">
+                        <h2>TabMaster PRO</h2>
+                        <p>Organizes browser tabs into groups and sessions.</p>
+                    </div>
+                </div>
+                <div class="card-buttons">
+                    <button class="remove-btn">Remove</button>
+                    <label class="toggle">
+                        <input type="checkbox" /> 
+                        <div class="toggle-track"></div>  
+                        <div class="toggle-thumb"></div>  
+                    </label>
+                </div>
+            </div>
+
+           
+            <div class="card">
+                <div class="card-header">
+                    <img src="./assets/images/logo-viewport-buddy.svg" alt="ViewportBuddy Icon"/>
+                    <div class="card-text">
+                        <h2>ViewportBuddy</h2>
+                        <p>Simulates various screen resolutions directly within the browser.</p>
+                    </div>
+                </div>
+                <div class="card-buttons">
+                    <button class="remove-btn">Remove</button>
+                    <label class="toggle">
+                        <input type="checkbox" /> 
+                        <div class="toggle-track"></div>  
+                        <div class="toggle-thumb"></div>  
+                    </label>
+                </div>
+            </div>
+
+           
+            <div class="card">
+                <div class="card-header">
+                    <img src="./assets/images/logo-markup-notes.svg" alt="Markup Notes Icon"/>
+                    <div class="card-text">
+                        <h2>Markup Notes</h2>
+                        <p>Enables annotation and notes directly onto webpages for collaborative debugging.</p>
+                    </div>
+                </div>
+                <div class="card-buttons">
+                    <button class="remove-btn">Remove</button>
+                    <label class="toggle">
+                        <input type="checkbox" /> 
+                        <div class="toggle-track"></div>  
+                        <div class="toggle-thumb"></div>  
+                    </label>
+                </div>
+            </div>
+
+           
+            <div class="card">
+                <div class="card-header">
+                    <img src="./assets/images/logo-grid-guides.svg" alt="GridGuides Icon"/>
+                    <div class="card-text">
+                        <h2>GridGuides</h2>
+                        <p>Overlay customizable grids and alignment guides on any webpage.</p>
+                    </div>
+                </div>
+                <div class="card-buttons">
+                    <button class="remove-btn">Remove</button>
+                    <label class="toggle">
+                        <input type="checkbox" /> 
+                        <div class="toggle-track"></div>  
+                        <div class="toggle-thumb"></div>  
+                    </label>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="./assets/images/logo-palette-picker.svg" alt="PalettePicker Icon"/>
+                    <div class="card-text">
+                        <h2>Palette Picker</h2>
+                        <p>Instantly extracts color palettes from any webpage.</p>
+                    </div>
+                </div>
+                <div class="card-buttons">
+                    <button class="remove-btn">Remove</button>
+                    <label class="toggle">
+                        <input type="checkbox" /> 
+                        <div class="toggle-track"></div>  
+                        <div class="toggle-thumb"></div>  
+                    </label>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="./assets/images/logo-link-checker.svg" alt="LinkChecker Icon"/>
+                    <div class="card-text">
+                        <h2>LinkChecker</h2>
+                        <p>.</p>
+                    </div>
+                </div>
+                <div class="card-buttons">
+                    <button class="remove-btn">Remove</button>
+                    <label class="toggle">
+                        <input type="checkbox" /> 
+                        <div class="toggle-track"></div>  
+                        <div class="toggle-thumb"></div>  
+                    </label>
+                </div>
+            </div>
+
+
+        
+            
+
+        </div>
+        
+    </Main>
+
+
+   
+</body>
+</html>
