@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+  background-color:hsl(217, 61%, 90%) ;
+  color:hsl(200, 60%, 99%) ;
+  min-height: 100vh;
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Noto Sans, sans-serif ;
+
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  border: 1px ridge;
+  border-radius: 16px;
+  background-color: white;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19) black;
+  width:90%;
+  align-items: center;
+  padding: 4px 10px;
+  font-size: 2px;
+}
+
+.nav-logo{
+  color: pink;
+}
+
+
+.theme-btn {
+  border: 1px solid hsl(217, 20%, 85%);
+  border-radius: 8px;
+  height: 36px;
+  width: 36px;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.dark-theme {
+  background: linear-gradient(180deg, #040918 0%, #091540 100%);
+  background-attachment: fixed;
+  color: hsl(217, 20%, 90%);
+}
+
+body.dark-theme svg{
+  color: white;
+}
+
+body.dark-theme nav {
+  background-color: hsl(227, 75%, 14%); 
+  border-color: hsl(225, 23%, 24%);  
+      
+}
+
+body .dark-theme .navlogo{
+  color: white;
+  fill: white;
+}
+
+body.dark-theme .theme-btn {
+  background: hsl(226, 25%, 17%);  
+  border-color: hsl(225, 23%, 24%); 
+}
+
+body.dark-theme .Listhead h1 {
+  color: white;
+}
+
+body.dark-theme button.button-filter {
+  background: hsl(226, 25%, 17%);   
+  border-color: hsl(225, 23%, 24%);  
+  color: hsl(217, 20%, 85%);
+}
+
+body.dark-theme button.button-filter:hover {
+  background: hsl(225, 23%, 24%); 
+}
+
+body.dark-theme .card {
+ background: hsl(226, 25%, 17%);; 
+}
+
+body.dark-theme .card-text h2 {
+  color: white;
+}
+
+body.dark-theme .card-text p {
+  color:hsl(217, 20%, 85%) ; 
+}
+
+body.dark-theme .card-buttons {
+  border-top-color: hsl(225, 23%, 24%); 
+}
+
+body.dark-theme .remove-btn {
+  border-color: hsl(225, 23%, 24%); 
+  color: hsl(217, 20%, 85%);
+  background: transparent;
+}
+
+Main {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.the-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+
+.Listhead h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: hsl(220, 20%, 15%);
+}
+
+
+.button-filter {
+  display: flex;
+  gap: 8px;
+}
+
+
+button.button-filter {
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: 1px solid hsl(217, 20%, 80%);
+  background: white;
+  color: hsl(220, 20%, 30%);
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+button.button-filter:hover {
+  background: hsl(217, 61%, 85%);
+}
+
+
+button.button-filter.All,
+button.button-filter.active {
+  background: hsl(0, 75%, 55%);
+  border-color: hsl(0, 75%, 55%);
+  color: white;
+  font-weight: 600;
+}
+
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  #grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1023px) {
+  #grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.card-header img {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+
+.card-text h2 {
+  font-size: 15px;
+  font-weight: 700;
+  color: hsl(220, 20%, 15%);
+  margin-bottom: 4px;
+}
+
+.card-text p {
+  font-size: 13px;
+  color: hsl(220, 10%, 50%);
+  line-height: 1.5;
+}
+
+
+.card-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid hsl(217, 20%, 90%);
+}
+
+
+.remove-btn {
+  padding: 6px 16px;
+  border: 1px solid hsl(217, 20%, 80%);
+  border-radius: 999px;
+  background: transparent;
+  color: hsl(220, 20%, 30%);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.remove-btn:hover {
+  background: hsl(0, 75%, 55%);
+  border-color: hsl(0, 75%, 55%);
+  color: white;
+}
+
+
+.toggle {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-track {
+  position: absolute;
+  inset: 0;
+  background: hsl(217, 20%, 80%);
+  border-radius: 999px;
+  transition: background 0.2s;
+}
+
+.toggle input:checked + .toggle-track {
+  background: hsl(0, 75%, 55%);
+}
+
+.toggle-thumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.2s;
+  pointer-events: none;
+}
+
+.toggle input:checked ~ .toggle-thumb {
+  transform: translateX(20px);
+}
