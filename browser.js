@@ -11,6 +11,11 @@ function toggleTheme() {
 
   themeIcon.alt = isDark ? 'A sun icon' : 'A moon icon';
 
+  const logoText = document.getElementById('logo-text');
+  if (logoText) {
+    logoText.setAttribute('fill', isDark ? '#ffffff' : '#091540');
+  }
+
   localStorage.setItem('theme', isDark ? 'dark' : 'light');
 }
 
@@ -24,6 +29,11 @@ function toggleTheme() {
       if (themeIcon) {
         themeIcon.src = './assets/images/icon-sun.svg';
         themeIcon.alt = 'A sun icon';
+      }
+
+      const logoText = document.getElementById('logo-text');
+      if (logoText) {
+        logoText.setAttribute('fill', '#ffffff');
       }
     });
   }
@@ -39,7 +49,7 @@ function filter(status) {
     let show = true;
     if (status === 'Active') show = isActive;
     if (status === 'Inactive') show = !isActive;
-    // 'All' -> show stays true
+    
 
     card.style.display = show ? 'flex' : 'none';
   });
@@ -59,13 +69,13 @@ document.addEventListener('DOMContentLoaded', () => {
     toggle.addEventListener('change', () => {
       const activeFilterBtn = document.querySelector('.button-filter.active');
       const currentFilter = activeFilterBtn
-        ? activeFilterBtn.classList[1] // e.g. "All", "Active", "Inactive"
+        ? activeFilterBtn.classList[1] 
         : 'All';
       filter(currentFilter);
     });
   });
 
-  
+
   document.querySelectorAll('.remove-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       const card = btn.closest('.card');
